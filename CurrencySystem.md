@@ -1,3 +1,5 @@
+# Currency System Feature (WIP)
+
 Looking to make a currency system for the server that allows for people to use to redeem things or utilize them as they may with different features. IE, gambling, redemption tokens, etc.
 
 Potential Features: 
